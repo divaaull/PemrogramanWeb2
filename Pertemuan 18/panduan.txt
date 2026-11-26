@@ -1,0 +1,14 @@
+PANDUAN php.ini - PERTEMUAN 18 (ERROR HANDLING 3)
+=================================================
+
+1. Hilangkan Notice (Undefined index / variable):
+   error_reporting = E_ALL & ~E_NOTICE
+
+2. Tambah batas waktu eksekusi script:
+   max_execution_time = 9999
+
+3. Tambah batas ukuran upload file (contoh 80 MB):
+   upload_max_filesize = 80M
+   post_max_size = 80M
+
+Catatan: Setelah edit php.ini, simpan lalu restart Apache.
